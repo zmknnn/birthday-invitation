@@ -79,7 +79,7 @@ const playlist = [
     },
     {
         name: "Vibe",
-        file: "assets/vibe.mp3"
+        file: "assets/Vibe.mp3"
     }
 ];
 

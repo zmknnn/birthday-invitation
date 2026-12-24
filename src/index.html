@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101a2d">
+    <title>Birthday.exe — Запрошення</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor-glow"></div>
+<div class="cursor-dot"></div>
+<div class="stars" id="stars"></div>
+<div class="snow" id="snow"></div>
+
+<nav class="navbar">
+    <a href="#home" class="logo">B-DAY<span>✦</span></a>
+
+    <div class="nav-status">
+        <span class="status-dot"></span>
+        ЗАПРОШЕННЯ АКТИВНЕ
+    </div>
+
+    <div class="music-player">
+        <div class="player-info">
+            <span class="player-icon">♫</span>
+            <div class="track-info">
+                <p id="trackName">French Café Jazz</p>
+                <span id="trackStatus">ГОТОВО ДО ВІДТВОРЕННЯ</span>
+            </div>
+        </div>
+
+        <div class="player-controls">
+            <button id="prevTrack" aria-label="Попередня композиція">|◀</button>
+            <button id="musicButton" aria-label="Відтворити музику">▶</button>
+            <button id="nextTrack" aria-label="Наступна композиція">▶|</button>
+        </div>
+
+        <input type="range" id="volume" min="0" max="1" step="0.05" value="0.5" aria-label="Гучність">
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <div class="hero-label">
+        <span>✧ ОСОБЛИВА ПОДІЯ ✧</span>
+        <span>№ 017 / 2027</span>
+    </div>
+
+    <div class="hero-content">
+        <p class="pre-title">ТИ ЗАПРОШЕНА НА...</p>
+
+        <h1 class="hero-title">
+            МІЙ
+            <span class="chrome-text">ДЕНЬ</span>
+            <span class="blue-text">НАРОДЖЕННЯ!</span>
+        </h1>
+
+        <div class="hero-decoration">
+            <div class="chrome-star star-one">✦</div>
+            <div class="chrome-ball"></div>
+            <div class="chrome-star star-two">❄</div>
+        </div>
+
+        <p class="hero-date">17 . 01 . 2027</p>
+        <p class="hero-subtitle">ОДИН ДЕНЬ. БАГАТО ЕМОЦІЙ. НЕЗАБУТНІ СПОГАДИ.</p>
+
+        <a href="#details" class="enter-button">
+            ПОЧАТИ ПРИГОДУ
+            <span>↘</span>
+        </a>
+    </div>
+
+
+
+    <div class="hero-side-text">БУДЕ ЛЕГЕНДАРНО</div>
+</section>
+
+<div class="marquee">
+    <div class="marquee-track">
+        <span>ТИ ЗАПРОШЕНА ❄ БУДЕ ВЕСЕЛО ✦ ГОТУЙСЯ ДО ПРИГОД ✧</span>
+        <span>ТИ ЗАПРОШЕНА ❄ БУДЕ ВЕСЕЛО ✦ ГОТУЙСЯ ДО ПРИГОД ✧</span>
+    </div>
+</div>
+
+<section class="details-section" id="details">
+    <p class="section-label">01 / ДЕТАЛІ СВЯТА</p>
+
+    <h2 class="section-title">
+        ЗБЕРЕЖИ<br>
+        <span class="chrome-text">ЦЮ ДАТУ.</span>
+    </h2>
+
+    <div class="date-banner">
+        <span>НЕДІЛЯ</span>
+        <strong>17.01.2027</strong>
+        <span>ПОЧАТОК О 14:00</span>
+    </div>
+
+    <h3 class="program-heading">ПЛАН НА ДЕНЬ <span>✦</span></h3>
+
+    <div class="schedule">
+        <div class="schedule-line"></div>
+
+        <div class="schedule-item">
+            <div class="schedule-time">13:30</div>
+            <div class="schedule-icon">❄️</div>
+            <div class="schedule-card">
+                <span class="schedule-label">МІСЦЕ ЗБОРУ</span>
+                <h3>Поштова площа</h3>
+                <p>Зустрічаємося тут, збираємося всі разом і вирушаємо назустріч пригодам!</p>
+                <span class="schedule-tag">SEE YOU THERE! ♡</span>
+            </div>
+        </div>
+
+        <div class="schedule-item">
+            <div class="schedule-time">14:00</div>
+            <div class="schedule-icon">🎮</div>
+            <div class="schedule-card">
+                <span class="schedule-label">ПЕРША ЗУПИНКА</span>
+                <h3>VR-квест-кімната</h3>
+                <p>Занурюємося у віртуальний світ, розгадуємо загадки та шукаємо пригоди!</p>
+                <span class="schedule-tag">GAME ON!</span>
+            </div>
+        </div>
+
+        <div class="schedule-item">
+            <div class="schedule-time">16:10</div>
+            <div class="schedule-icon">🍽️</div>
+            <div class="schedule-card">
+                <span class="schedule-label">ДРУГА ЗУПИНКА</span>
+                <h3>Buffalino</h3>
+                <p>Продовжуємо святкувати, смачно їмо та проводимо час разом!</p>
+                <span class="schedule-tag">LET'S CELEBRATE!</span>
+            </div>
+        </div>
+    </div>
+
+    <p class="details-note">ТВОЯ ПРИСУТНІСТЬ — НАЙКРАЩИЙ ПОДАРУНОК ♡</p>
+</section>
+
+<section class="countdown-section">
+    <p class="section-label">02 / ОЧІКУВАННЯ</p>
+    <h2>ДО СВЯТА ЗАЛИШИЛОСЯ...</h2>
+
+    <div class="countdown" id="countdown">
+        <div class="count-box">
+            <strong id="days">00</strong>
+            <span>ДНІВ</span>
+        </div>
+        <div class="count-box">
+            <strong id="hours">00</strong>
+            <span>ГОДИН</span>
+        </div>
+        <div class="count-box">
+            <strong id="minutes">00</strong>
+            <span>ХВИЛИН</span>
+        </div>
+        <div class="count-box">
+            <strong id="seconds">00</strong>
+            <span>СЕКУНД</span>
+        </div>
+    </div>
+</section>
+
+<section class="rsvp-section" id="rsvp">
+    <p class="section-label">03 / ОСТАННЄ ПИТАННЯ</p>
+
+    <h2 class="section-title">
+        ЧИ БУДЕШ ТИ<br>
+        <span class="chrome-text">НА МОЄМУ ДНІ НАРОДЖЕННЯ?</span>
+    </h2>
+
+    <p class="rsvp-description">
+        Дуже сподіваюся побачити тебе! ♡
+    </p>
+
+    <div class="final-scroll-hint">
+        <p>ПРОГОРТАЙ ТРОШКИ ВНИЗ</p>
+        <a href="#secret" class="final-scroll-arrow">↓</a>
+    </div>
+</section>
+
+<section class="secret-section" id="secret">
+    <p>ТИ ДОГОРТАЛА ДО КІНЦЯ...</p>
+
+    <button id="secretButton" class="secret-button">
+        А ТЕПЕР НАТИСНИ СЮДИ ✧
+    </button>
+
+    <div id="secretMessage" class="secret-message hidden">
+        <h2>ТИ ЛЕГЕНДА!</h2>
+        <p>Тепер точно побачимося на святі! ♡</p>
+        <div class="secret-star">★</div>
+    </div>
+</section>
+
+<footer>
+    <span>ЗРОБЛЕНО З ♡</span>
+    <span>BIRTHDAY.EXE © 2027</span>
+</footer>
+
+<audio id="music" autoplay preload="auto"></audio>
+<script src="script.js"></script>
+
+</body>
+</html>

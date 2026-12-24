@@ -89,14 +89,24 @@ music.volume = Number(volume.value);
 
 function loadTrack(index) {
     currentTrack = (index + playlist.length) % playlist.length;
+
+    music.pause();
     music.src = playlist[currentTrack].file;
+    music.load();
+
     trackName.textContent = playlist[currentTrack].name;
     trackStatus.textContent = "ГОТОВО ДО ВІДТВОРЕННЯ";
     musicButton.textContent = "▶";
 }
-
 async function playMusic() {
     try {
+        if (music.readyState < 2) {
+            await new Promise((resolve, reject) => {
+                music.addEventListener("canplay", resolve, { once: true });
+                music.addEventListener("error", reject, { once: true });
+            });
+        }
+
         await music.play();
 
         musicButton.textContent = "Ⅱ";
@@ -104,8 +114,7 @@ async function playMusic() {
     } catch (error) {
         musicButton.textContent = "▶";
         trackStatus.textContent = "НЕ ВДАЛОСЯ ВІДТВОРИТИ";
-
-        console.error("Помилка відтворення музики:", error);
+        console.error("Помилка відтворення:", error);
     }
 }
 

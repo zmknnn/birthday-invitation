@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800&display=swap');
+
 :root {
     --bg: #101a2d;
     --panel: #1c2941;
@@ -1264,4 +1266,40 @@ body {
         min-height: 100svh;
         height: auto;
     }
+}
+
+
+/* Disable all scroll snapping so mobile browsers do not pull the page back */
+html,
+body {
+    scroll-snap-type: none !important;
+    scroll-behavior: auto !important;
+    overscroll-behavior-y: auto !important;
+}
+
+.rsvp-section,
+.secret-section,
+.details-section,
+.countdown-section,
+.hero {
+    scroll-snap-align: none !important;
+    scroll-snap-stop: normal !important;
+}
+
+body {
+    min-height: 100%;
+    height: auto;
+    overflow-y: visible !important;
+    touch-action: pan-y;
+}
+
+.rsvp-section {
+    height: auto;
+    overflow: visible !important;
+}
+
+.secret-section {
+    min-height: 180px;
+    overflow: visible !important;
+    padding-bottom: 90px;
 }

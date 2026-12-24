@@ -1303,3 +1303,34 @@ body {
     overflow: visible !important;
     padding-bottom: 90px;
 }
+
+
+/* Stabilize the background while scrolling to the final section */
+body {
+    position: relative;
+    isolation: isolate;
+}
+
+body::before {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+@media (max-width: 700px) {
+    body::before {
+        position: absolute;
+        min-height: 100%;
+    }
+
+    .stars,
+    .snow {
+        transform: translateZ(0);
+        backface-visibility: hidden;
+    }
+
+    .snowflake {
+        backface-visibility: hidden;
+    }
+}

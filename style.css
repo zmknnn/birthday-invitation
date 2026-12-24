@@ -1222,3 +1222,46 @@ html {
         transform: translateY(25px);
     }
 }
+
+
+/* Mobile scrolling fix */
+html {
+    scroll-snap-type: none;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+body {
+    overflow-x: hidden;
+    overflow-y: visible;
+    touch-action: pan-y;
+}
+
+.rsvp-section {
+    overflow: visible;
+    scroll-snap-align: none;
+}
+
+.secret-section {
+    position: relative;
+    z-index: 3;
+    padding-bottom: max(70px, env(safe-area-inset-bottom));
+}
+
+.secret-button {
+    position: relative;
+    z-index: 4;
+    touch-action: manipulation;
+}
+
+@media (max-width: 700px) {
+    html, body {
+        min-height: 100%;
+        overscroll-behavior-y: auto;
+    }
+
+    .rsvp-section {
+        min-height: 100svh;
+        height: auto;
+    }
+}
